@@ -7,4 +7,4 @@ the project has 3 main classes:
 1.Monom - represents a Monom and has mathematical opeartions on it .
 2.Polyonom - represents a Polynom and has mathematical opeartions on it .
 3.Complex function represents a function witch is composed out of other functions that has opeartion  between them.
-4.Functions_GUI a class that represents a collection of complex functions to be drawn.
+4.Functions_GUI a class that represents a collection of complex functions to be drawn and save/load from file also load setting from jason format.
