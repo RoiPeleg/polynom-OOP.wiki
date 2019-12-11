@@ -1,0 +1,13 @@
+FunctionsGUI class
+the collection is stored Java's Arraylist.
+
+it is a collection of functions that can be drawn and to be saved and loaded from file.
+
+the collection is stored Java's Arraylist.
+
+initFromFile - gets a file name to init the collection from.
+saveToFile - saves the collection to to a given file.
+drawFunctions - draws all functions in the collection with give height and width to the app window, and ranges to x and y axis.
+drawFunctions(jsonfilename) - same as normal drawFunction just gets the settings from a given json file (ranges,width,height)
+
+rest of the functoins warps Java's Arraylist functions.
