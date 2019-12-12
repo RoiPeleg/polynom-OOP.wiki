@@ -1,4 +1,5 @@
 is tree like data structre for functions 
+can be constructed from a string as well as Polynom or ant other class that implements function interface.
 uses Enums to get all operations, has composition, division, multiplication , addition, subtraction, maximum/minimum function.
 the class has right and left pointers to functions and an Operation as paramaters.
 
