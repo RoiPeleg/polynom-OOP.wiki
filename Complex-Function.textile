@@ -1,0 +1,12 @@
+is tree like data structre for functions 
+uses Enums to get all operations, has composition, division, multiplication , addition, subtraction, maximum/minimum function.
+the class has right and left pointers to functions and an Operation as paramaters.
+
+All opeartions work as follows:
+copy the current object and set it as left and set given function to be right and saves the matching operation.
+
+inifromString - return new complex function as function from given string.
+
+equals - assums given object must be function, inorder to compare to a range of values between the given function and the current complex function.
+
+copy - returns new copy of current object.
